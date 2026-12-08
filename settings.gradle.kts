@@ -13,4 +13,4 @@ plugins {
 rootProject.name = "leasingninja"
 
 include("leasingninja-sales")
-include("leasingninja-riskmanagement")
+include("leasingninja-riskassessment")
